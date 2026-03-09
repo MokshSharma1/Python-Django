@@ -1,0 +1,31 @@
+{% extends 'main.html' %}
+
+{% block title %}LOGIN{% endblock %}
+
+{% block content %}
+
+<section class="form-page">
+    <h1>LOGIN FORM</h1>   
+    <center>
+<div class="sign-up">
+    <form action="{% url 'lgn' %}" method="post">
+ {% csrf_token %}
+            <label for="{{ form.username.id_for_label }}">USERNAME : </label>
+            <input type="text" name="{{form.username.name}}" value="{{form.username.value}}"> <br>
+            <p>{{ form.username.errors }}</p>
+
+            <label for="{{ form.password.id_for_label }}">PASSWORD : </label>
+            <input type="password" name="{{form.password.name}}" value="{{form.password.value}}"> <br>
+            <p>{{ form.password.errors }}</p>
+                        
+            <input class="submit" type="submit" value="Submit">
+        </form> 
+        <p>Create an Account <a href="{% url 'signup' %}">SIGN UP</a></p>
+    </div>
+    </center>
+    <!-- {{form.as_p}} -->       
+    <!-- </div> -->
+
+</section>
+
+{% endblock %}

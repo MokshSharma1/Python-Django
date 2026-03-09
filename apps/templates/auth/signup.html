@@ -1,0 +1,39 @@
+{% extends 'main.html' %}
+
+{% block title %}SIGNUP {% endblock %}
+
+{% block content %}
+
+<section class="form-page">
+    
+    <h1>SIGN-UP FORM</h1>
+       
+    <center>
+<div class="sign-up">
+    <form action="{% url 'signup' %}" method="post">
+ {% csrf_token %}
+            <label for="{{ form.username.id_for_label }}">USERNAME : </label>
+            <input type="text" name="{{form.username.name}}" value="{{form.username.value}}"> <br>
+            <p>{{ form.username.errors }}</p>
+
+            <label for="{{ form.password1.id_for_label }}">PASSWORD : </label>
+            <input type="password" name="{{form.password1.name}}" value="{{form.password1.value}}"> <br>
+            <p>{{ form.password1.errors }}</p>
+            
+            <label for="{{ form.password2.id_for_label }}">Re-Enter Password : </label>
+            <input type="password" name="{{form.password2.name}}" value="{{form.password2.value}}"> <br>
+            <p>{{ form.password2.errors }}</p>
+            
+            <input type="submit" value="Submit">
+        </form> 
+        <p>Already Have an Account <a href="{% url 'lgn' %}">LOGIN</a></p>
+    </div>
+    </center>
+    <!-- {{form.as_p}} -->
+       
+    </div>
+
+</section>
+
+
+{% endblock %}

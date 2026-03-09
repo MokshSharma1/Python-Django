@@ -1,0 +1,41 @@
+*{
+    padding: 0%;
+    margin: 0%;  
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+} 
+.form-page{
+    font-size: 18px;  
+    background-color: antiquewhite;
+    width: 100%;
+    height: 100vh; 
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+h1{  
+    color: red;
+    font-size: 50px ;
+    text-align: center;
+    align-items: center;
+    padding-top: 150px;
+    line-height: 2em; 
+    text-decoration: underline; 
+} 
+form{
+    padding-top: 35px; 
+    line-height: 35px;
+}
+.sign-up{ 
+    background-color: rgba(165, 42, 42, 0.811);
+    width: 45%;
+    height: 30vh;
+    border-radius: 20px;
+} 
+input .submit{ 
+    height: 20px;
+}
+input{
+    border-radius: 10px;
+    height: 20px;
+    width: 120px;
+}
+
